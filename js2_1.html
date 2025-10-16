@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+</head>
+<body>
+        <div id="answer"></div>
+        <script>
+                function count(numbers, value) {
+                        let count = 0;
+                        for (let i = 0; i < numbers.length; i++) {
+                                if (numbers[i] < value) {
+                                        count++;
+                                }
+                        }
+                        return count;
+                }
+                function testCount() {
+                        let numbers = [3, 55, 30, 28, 9, 12];
+                        let value = 10;
+
+                        let result = count(numbers, value);
+
+                        document.getElementById("answer").textContent = result;
+                }
+                testCount();
+        </script>
+</body>
+</html>

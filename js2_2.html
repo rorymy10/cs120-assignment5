@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+</head>
+<body>
+        <div id="answer"></div>
+        <script>
+                let sentence = prompt("Write a sentence!");
+                let words = sentence.split(" ");
+                let length = words.length;
+
+                for (let i = 0; i < words.length; i++) {
+                        if (words[i] === "") {
+                                length--;
+                        }
+                }
+                
+                document.getElementById("answer").textContent = length;
+        </script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+</head>
+<body>
+        <div id="answer">
+                <select size="10" id="state-select"></select>
+                <button id="add-state">Add State</button>
+
+                <div>
+                        <button id="clear-states">Clear States</button>
+                        <ul id="state-list"></ul>
+                </div>
+                
+        </div>
+        <script>
+                let states = [
+                        "Illinois", "Indiana", "Iowa", "Kansas", "Kentucky", "Louisiana",
+                        "Maine", "Maryland", "Massachusetts", "Michigan"
+                ];
+                let select = document.getElementById("state-select");
+                states.forEach(state => {
+                        let option = document.createElement("option");
+                        option.value = state;
+                        option.textContent = state;
+                        select.appendChild(option);
+                });
+
+                document.getElementById("add-state").onclick = function() {
+                        let selectedState = select.value;
+                        if (selectedState) {
+                                let li = document.createElement("li");
+                                li.textContent = selectedState;
+                                document.getElementById("state-list").appendChild(li);
+                        }
+                };
+                document.getElementById("clear-states").onclick = function() {
+                        document.getElementById("state-list").innerHTML = "";
+                };
+        </script>
+</body>
+</html>

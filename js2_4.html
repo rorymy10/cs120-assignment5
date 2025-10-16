@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+</head>
+<body>
+        <div id="answer">
+                <form>
+                        <label for="name">Your Name:
+                                <input type="text" id="name" name="name">
+                        </label>
+                        <label for="Hello">
+                                <input type="button" id="hello" value="Hello" onclick="speak('Hello')">
+                        </label>
+                        <label for="Goodbye">
+                                <input type="button" id="goodbye" value="Goodbye" onclick="speak('Goodbye')">
+                        </label>
+                        <label for="Greetings">
+                                <input type="button" id="greetings" value="Greetings" onclick="speak('Greetings')">
+                        </label>
+                </form>
+        </div>
+        <script>
+                function speak(prefix) {
+                        let name = document.getElementById("name").value;
+                        alert(prefix + ", " + name + "!");
+                }
+        </script>
+</body>
+</html>

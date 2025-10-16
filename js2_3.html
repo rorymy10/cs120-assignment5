@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+</head>
+<body>
+        <div id="answer"></div>
+        <script>
+                let names = "Pat, Chris, Marlon, Ferncroft, Assunta";
+                let namesList = names.split(", ");
+
+                let answerdiv = document.getElementById("answer");
+
+                answerdiv.innerHTML = "<ol id='namelist'>";
+                
+                namesList.forEach((name, index) => {
+                        let li = document.createElement("li");
+                        li.textContent = name;
+                        document.getElementById("namelist").appendChild(li);
+                });
+                answerdiv.innerHTML += "</ol>";
+        </script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+</head>
+<body>
+        <div id="answer">
+                <form>
+                        <label for="name">Your Name:
+                                <input type="text" id="name" name="name">
+                        </label>
+                        <label for="Hello">
+                                <input type="button" id="hello" value="Hello">
+                        </label>
+                        <label for="Goodbye">
+                                <input type="button" id="goodbye" value="Goodbye">
+                        </label>
+                        <label for="Greetings">
+                                <input type="button" id="greetings" value="Greetings">
+                        </label>
+                </form>
+        </div>
+        <script>
+                function speak(event) {
+                        let prefix = event.target.value;
+                        let name = document.getElementById("name").value;
+                        alert(prefix + ", " + name + "!");
+                }
+
+                window.onload = function() {
+                        let ids = ['hello', 'goodbye', 'greetings'];
+                        ids.forEach(id => {
+                                let btn = document.getElementById(id);
+                                btn.addEventListener('click', speak);
+                        });
+                };
+        </script>
+</body>
+</html>
